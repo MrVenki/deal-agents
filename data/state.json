@@ -470,6 +470,16 @@
       "text": "🚰 Preethi Blue Leaf Diamond 750W mixer grinder\n750W mixer grinder with three jars and a flexi lid.\nCheck the current price and reviews before you buy.",
       "url": "https://www.amazon.in/dp/B0188KPKB2?tag=55555037-21",
       "link": "https://deal-redirect.helloagents.workers.dev/go?u=aHR0cHM6Ly93d3cuYW1hem9uLmluL2RwL0IwMTg4S1BLQjI_dGFnPTU1NTU1MDM3LTIx&n=water-kitchen&p=preethi-blue-leaf-mixer&s=telegram"
+    },
+    {
+      "id": "mxds13dt-0",
+      "dealId": "ilife-v20",
+      "niche": "home-comfort",
+      "date": "2026-12-07",
+      "title": "ILIFE V20 robot vacuum cleaner",
+      "text": "🏠 ILIFE V20 robot vacuum cleaner\n2-in-1 vacuum and mop with laser navigation.\nCheck the current price and reviews before you buy.",
+      "url": "https://www.amazon.in/dp/B0DPHKKJ62?tag=55555037-21",
+      "link": "https://deal-redirect.helloagents.workers.dev/go?u=aHR0cHM6Ly93d3cuYW1hem9uLmluL2RwL0IwRFBIS0tKNjI_dGFnPTU1NTU1MDM3LTIx&n=home-comfort&p=ilife-v20&s=telegram"
     }
   ],
   "llm": {},
@@ -483,7 +493,7 @@
       "clicks": 0
     },
     "home-comfort": {
-      "posts": 8,
+      "posts": 9,
       "clicks": 0
     }
   }
